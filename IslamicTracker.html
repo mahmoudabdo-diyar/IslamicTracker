@@ -20,7 +20,7 @@
     .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:12px}.form-grid .full{grid-column:1/-1}.drop-zone{border:1px dashed rgba(247,200,115,.55);border-radius:18px;padding:16px;text-align:center;color:#ffe5ae;background:rgba(247,200,115,.08);cursor:pointer}.drop-zone.drag{background:rgba(37,211,102,.16);border-color:rgba(37,211,102,.8)}.preview-img{width:130px;height:130px;border-radius:24px;object-fit:cover;margin-top:10px;border:2px solid rgba(255,255,255,.25)}.message-btn{width:100%;margin-top:10px;padding:14px 15px;border-radius:17px;background:#fff;color:#1d1d1d;font-size:15px;line-height:1.7;text-align:right;box-shadow:0 10px 25px rgba(0,0,0,.12)}.message-btn.primary{background:linear-gradient(135deg,var(--green),#7ef0a6);color:#063b19}
     .tracker-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.tracker-btn{border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:12px 8px;background:rgba(255,255,255,.09);color:#fff;font-weight:900}.tracker-btn.done{background:rgba(37,211,102,.22);border-color:rgba(37,211,102,.85);color:#baffcf}.report-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}.report-card{border-radius:20px;padding:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.13);text-align:center}.report-card .big{font-size:26px;font-weight:950;color:var(--gold);direction:ltr}.report-card .label{margin-top:6px;color:#ddd;font-size:13px}.progress-bar{height:10px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden;margin-top:10px}.progress-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--gold))}
     .month-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.month-day{border-radius:16px;padding:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);min-height:92px}.month-day.today{border-color:rgba(247,200,115,.8);background:rgba(247,200,115,.12)}.month-day-head{display:flex;justify-content:space-between;gap:6px;color:var(--gold2);font-weight:950;margin-bottom:7px;font-size:12px}.mini-prayers{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}.mini-prayer{border:0;border-radius:8px;padding:5px 1px;font-size:10px;text-align:center;background:rgba(255,255,255,.10);color:#999;min-width:0;cursor:pointer}.mini-prayer:disabled{cursor:not-allowed;opacity:.45}.mini-prayer.done{background:rgba(37,211,102,.22);color:#9affbb}.mini-prayer.missed{background:rgba(255,107,107,.18);color:#ff9a9a}.month-total{margin-top:6px;text-align:center;font-size:11px;color:#ddd;direction:ltr}
-    .quran-list{display:grid;gap:10px}.quran-item{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px;border-radius:18px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.13)}.quran-item.done{background:rgba(37,211,102,.18);border-color:rgba(37,211,102,.7)}.quran-number{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--gold),#fff0c5);color:#3b2a00;display:flex;align-items:center;justify-content:center;font-weight:950;direction:ltr}.quran-title{font-weight:950}.quran-meta{color:#ccc;font-size:12px;margin-top:4px}
+    .quran-list{display:grid;gap:10px}.quran-item{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px;border-radius:18px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.13)}.quran-item.done{background:rgba(37,211,102,.18);border-color:rgba(37,211,102,.7)}.quran-number{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--gold),#fff0c5);color:#3b2a00;display:flex;align-items:center;justify-content:center;font-weight:950;direction:ltr}.quran-title{font-weight:950}.quran-meta{color:#ccc;font-size:12px;margin-top:4px}
     .celebration-overlay{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.58);backdrop-filter:blur(7px);overflow:hidden}.celebration-overlay.show{display:flex}.celebration-card{position:relative;width:min(520px,calc(100vw - 34px));border-radius:34px;padding:34px 26px;text-align:center;background:linear-gradient(135deg,rgba(247,200,115,.28),rgba(37,211,102,.22)),rgba(25,25,25,.92);border:1px solid rgba(247,200,115,.45);box-shadow:0 30px 90px rgba(0,0,0,.55);animation:celebrationPop .55s cubic-bezier(.2,1.2,.3,1) forwards}.celebration-icon{font-size:82px;line-height:1;animation:iconPulse 1s ease-in-out infinite}.celebration-title{font-size:34px;font-weight:950;color:var(--gold2);margin-top:12px}.celebration-text{font-size:18px;color:#fff;margin-top:10px;line-height:1.8}.confetti{position:absolute;width:10px;height:18px;border-radius:3px;top:-30px;animation:confettiFall 3.6s ease-in forwards}.sparkle{position:absolute;font-size:28px;animation:sparklePop 1.4s ease-out forwards}@keyframes celebrationPop{0%{opacity:0;transform:scale(.65) translateY(40px)}70%{opacity:1;transform:scale(1.07) translateY(0)}100%{transform:scale(1)}}@keyframes iconPulse{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.13) rotate(-5deg)}}@keyframes confettiFall{0%{transform:translateY(-20px) rotate(0deg);opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:.2}}@keyframes sparklePop{0%{opacity:0;transform:scale(.2)}25%{opacity:1;transform:scale(1.2)}100%{opacity:0;transform:scale(.8) translateY(-90px)}}
     .toast-wrap{position:fixed;right:22px;bottom:22px;z-index:99999;display:grid;gap:12px;width:min(360px,calc(100vw - 44px));pointer-events:none}.toast-card{direction:rtl;pointer-events:auto;border-radius:22px;padding:16px;background:rgba(25,25,25,.92);border:1px solid rgba(247,200,115,.35);box-shadow:0 18px 45px rgba(0,0,0,.42);backdrop-filter:blur(18px);display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;opacity:0;transform:translateY(24px) scale(.96);animation:toastIn .28s ease forwards}.toast-icon{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,var(--gold),#fff0c5);color:#3b2a00;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900}.toast-title{font-weight:950;color:var(--gold2);font-size:16px}.toast-body{color:#e8e8e8;font-size:13px;margin-top:4px;line-height:1.55}.toast-close{background:rgba(255,255,255,.10);color:#fff;width:30px;height:30px;border-radius:50%;padding:0}@keyframes toastIn{to{opacity:1;transform:translateY(0) scale(1)}}@keyframes toastOut{to{opacity:0;transform:translateY(24px) scale(.96)}}
     @media(max-width:1100px){.topbar,.layout-grid{grid-template-columns:1fr}.clock-box{text-align:right}.action-cards{grid-template-columns:repeat(3,1fr)}.prayers-grid,.tracker-grid,.report-grid{grid-template-columns:repeat(2,1fr)}.month-grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:620px){body{padding:14px}.action-cards{grid-template-columns:repeat(2,1fr)}.city-list,.prayers-grid,.tracker-grid,.report-grid,.recipients-grid,.form-grid,.month-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.city-search-row{grid-template-columns:1fr}.next-main{flex-direction:column;align-items:flex-start}.modal-card{padding:16px}.modal-body{overflow:auto}.modal-card.monthly .modal-body{overflow:auto}}
@@ -37,7 +37,19 @@
 <div class="modal-overlay" id="cityManagerModal"><div class="modal-card glass"><div class="modal-header"><div class="modal-title">إدارة المدن</div><button class="close-btn" onclick="closeModal('cityManagerModal')">×</button></div><div class="modal-body"><label>ابحث عن مدينة لإضافتها</label><div class="city-search-row"><input id="newCitySearch" placeholder="مثال: دبي" /><button class="btn-gold" onclick="searchCityForAdd()">بحث</button></div><div class="search-results" id="newCityResults"></div><div class="form-grid" style="margin-top:14px"><div><label>اسم المدينة</label><input id="newCityName" placeholder="اسم المدينة" /></div><div><label>صورة المدينة</label><div class="drop-zone" id="cityDropZone">اسحب الصورة هنا أو اضغط للاختيار<input id="newCityFile" type="file" accept="image/*" style="display:none" /></div><img id="cityPreview" class="preview-img" style="display:none" /></div></div><button class="btn-green" onclick="addCity()">إضافة للمدن</button></div></div></div>
 <div class="modal-overlay" id="trackingModal"><div class="modal-card glass"><div class="modal-header"><div class="modal-title">تتبع الصلاة</div><button class="close-btn" onclick="closeModal('trackingModal')">×</button></div><div class="modal-body no-scroll"><div class="tracker-grid" id="trackerGrid"></div><div class="button-row" style="margin-top:12px"><button class="btn-red" onclick="resetToday()">مسح اليوم</button><button class="btn-gold" onclick="renderTrackingPopup()">تحديث التقرير</button></div><h2 style="margin-top:18px">تقرير الشهر</h2><div class="report-grid" id="reportGrid"></div></div></div></div>
 <div class="modal-overlay" id="monthlyModal"><div class="modal-card monthly glass"><div class="modal-header"><div class="modal-title">لوحة الشهر</div><button class="close-btn" onclick="closeModal('monthlyModal')">×</button></div><div class="modal-body"><div class="month-grid" id="monthGrid"></div></div></div></div>
-<div class="modal-overlay" id="quranModal"><div class="modal-card glass"><div class="modal-header"><div class="modal-title">قراءة جزء عم</div><button class="close-btn" onclick="closeModal('quranModal')">×</button></div><div class="modal-body"><div class="hint" style="margin-bottom:12px">السور مرتبة من الأقصر إلى الأطول، والمكتملة تظهر في الأعلى.</div><div class="quran-list" id="quranList"></div></div></div></div>
+<div class="modal-overlay" id="quranModal"><div class="modal-card glass"><div class="modal-header"><div class="modal-title">قراءة جزء عم</div><button class="close-btn" onclick="closeModal('quranModal')">×</button></div><div class="modal-body"><div class="hint" style="margin-bottom:12px">السور مرتبة من الأقصر إلى الأطول، والمكتملة تظهر في الأعلى.</div><div class="form-grid" style="margin-bottom:12px">
+  <div><label>اسم السورة</label><input id="surahName" placeholder="مثال: يس" /></div>
+  <div><label>عدد الآيات</label><input id="surahAyat" placeholder="مثال: 83" /></div>
+  <div class="full"><button class="btn-green" onclick="addSurah()">إضافة سورة</button></div>
+</div>
+<div style="margin-bottom:14px">
+  <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:8px;color:var(--gold2);font-weight:900">
+    <span>تقدم القراءة</span>
+    <span id="quranProgressText" style="direction:ltr">0 / 0 - 0%</span>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" id="quranProgressFill" style="width:0%"></div></div>
+</div>
+<div class="quran-list" id="quranList"></div></div></div></div>
 <div class="celebration-overlay" id="celebrationOverlay"><div class="celebration-card" id="celebrationCard"><div class="celebration-icon" id="celebrationIcon">🎉</div><div class="celebration-title" id="celebrationTitle">إنجاز رائع</div><div class="celebration-text" id="celebrationText">تم تسجيل الإنجاز بنجاح</div></div></div><div class="toast-wrap" id="toastWrap"></div>
 <script>
 const defaultCities={kuwait:{name:"الكويت",img:"kuwait.png",subtitle:"أبراج الكويت",latitude:29.3759,longitude:47.9774,timezone:"Asia/Kuwait"},tunis:{name:"تونس",img:"Tunis.png",subtitle:"مدينة تونس",latitude:36.8065,longitude:10.1815,timezone:"Africa/Tunis"},sfax:{name:"صفاقس",img:"Sfax.png",subtitle:"باب البحر",latitude:34.7406,longitude:10.7603,timezone:"Africa/Tunis"}};
@@ -45,7 +57,24 @@ let presetCities=loadCities(),selectedCity={...(Object.values(presetCities)[0]||
 const defaultRecipients=[{name:"زوجتي",phone:"96594476040",selected:true,img:"https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&h=160&q=80"},{name:"تجربة - أنا",phone:"96596639450",selected:false,img:"https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&h=160&q=80"}];
 let recipients=loadRecipients(),editingRecipientIndex=null,recipientImageData="";
 const prayerConfig={Fajr:{ar:"الفجر",emoji:"🌅",messages:["الصلاة خير من النوم… صلاة الفجر","الصلاة خير من النوم… الفجر نادى","الله أكبر الله أكبر… صلاة الفجر"]},Dhuhr:{ar:"الظهر",emoji:"☀️",messages:["الله أكبر الله أكبر… صلاة الظهر","الله أكبر الله أكبر… حان وقت صلاة الظهر","حي على الصلاة… صلاة الظهر"]},Asr:{ar:"العصر",emoji:"🌤️",messages:["حي على الصلاة حي على الفلاح… صلاة العصر","حي على الفلاح… صلاة العصر","الله أكبر الله أكبر… صلاة العصر"]},Maghrib:{ar:"المغرب",emoji:"🌇",messages:["الله أكبر… حي على الصلاة… صلاة المغرب","الله أكبر الله أكبر… صلاة المغرب","حي على الصلاة حي على الفلاح… صلاة المغرب"]},Isha:{ar:"العشاء",emoji:"🌙",messages:["قد قامت الصلاة… صلاة العشاء","الله أكبر الله أكبر… صلاة العشاء","حي على الصلاة حي على الفلاح… صلاة العشاء"]}};
-const juzAmma=[{n:108,name:"الكوثر",v:3},{n:110,name:"النصر",v:3},{n:103,name:"العصر",v:3},{n:112,name:"الإخلاص",v:4},{n:106,name:"قريش",v:4},{n:113,name:"الفلق",v:5},{n:105,name:"الفيل",v:5},{n:111,name:"المسد",v:5},{n:109,name:"الكافرون",v:6},{n:114,name:"الناس",v:6},{n:107,name:"الماعون",v:7},{n:94,name:"الشرح",v:8},{n:95,name:"التين",v:8},{n:99,name:"الزلزلة",v:8},{n:102,name:"التكاثر",v:8},{n:97,name:"القدر",v:5},{n:93,name:"الضحى",v:11},{n:100,name:"العاديات",v:11},{n:101,name:"القارعة",v:11},{n:91,name:"الشمس",v:15},{n:86,name:"الطارق",v:17},{n:96,name:"العلق",v:19},{n:87,name:"الأعلى",v:19},{n:90,name:"البلد",v:20},{n:92,name:"الليل",v:21},{n:85,name:"البروج",v:22},{n:84,name:"الانشقاق",v:25},{n:88,name:"الغاشية",v:26},{n:81,name:"التكوير",v:29},{n:89,name:"الفجر",v:30},{n:83,name:"المطففين",v:36},{n:98,name:"البينة",v:8},{n:78,name:"النبأ",v:40},{n:80,name:"عبس",v:42},{n:79,name:"النازعات",v:46}].sort((a,b)=>a.v-b.v||b.n-a.n);
+const juzAmmaDefault=[
+{n:108,name:"الكوثر",v:3},{n:103,name:"العصر",v:3},{n:110,name:"النصر",v:3},
+{n:106,name:"قريش",v:4},{n:112,name:"الإخلاص",v:4},
+{n:113,name:"الفلق",v:5},{n:111,name:"المسد",v:5},{n:97,name:"القدر",v:5},
+{n:114,name:"الناس",v:6},{n:109,name:"الكافرون",v:6},
+{n:104,name:"الهمزة",v:9},{n:102,name:"التكاثر",v:8},{n:107,name:"الماعون",v:7},
+{n:99,name:"الزلزلة",v:8},{n:100,name:"العاديات",v:11},{n:101,name:"القارعة",v:11},
+{n:92,name:"الليل",v:21},{n:91,name:"الشمس",v:15},{n:93,name:"الضحى",v:11},
+{n:94,name:"الشرح",v:8},{n:95,name:"التين",v:8},{n:96,name:"العلق",v:19},
+{n:98,name:"البينة",v:8},{n:86,name:"الطارق",v:17},{n:87,name:"الأعلى",v:19},
+{n:88,name:"الغاشية",v:26},{n:89,name:"الفجر",v:30},{n:90,name:"البلد",v:20},
+{n:85,name:"البروج",v:22},{n:84,name:"الانشقاق",v:25},{n:83,name:"المطففين",v:36},
+{n:82,name:"الانفطار",v:19},{n:81,name:"التكوير",v:29},{n:80,name:"عبس",v:42},
+{n:79,name:"النازعات",v:46},{n:77,name:"المرسلات",v:50},{n:78,name:"النبأ",v:40}
+];
+function loadCustomSurahs(){try{return JSON.parse(localStorage.getItem('custom-surahs-v1'))||[]}catch{return[]}}
+function saveCustomSurahs(arr){localStorage.setItem('custom-surahs-v1',JSON.stringify(arr))}
+function getAllSurahs(){const custom=loadCustomSurahs();return [...juzAmmaDefault, ...custom];}
 let todayPrayerTimes={},countdownTimer=null,clockTimer=null,celebrationTimer=null;
 function storageKey(){return"prayer-tracker-v3"}function recipientsKey(){return"whatsapp-recipients-v1"}function citiesKey(){return"prayer-cities-v2"}function quranKey(){return"juz-amma-reading-v1"}function todayKey(){const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}function monthKey(){const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`}function loadTracker(){try{return JSON.parse(localStorage.getItem(storageKey()))||{}}catch{return{}}}function saveTracker(d){localStorage.setItem(storageKey(),JSON.stringify(d))}function loadRecipients(){try{return JSON.parse(localStorage.getItem(recipientsKey()))||defaultRecipients}catch{return defaultRecipients}}function saveRecipients(){try{localStorage.setItem(recipientsKey(),JSON.stringify(recipients))}catch(e){showInAppToast("⚠️","الصورة كبيرة جداً","تم تجاوز مساحة التخزين. جرّب صورة أصغر أو احذف بعض جهات الاتصال/الصور.");throw e}}function loadCities(){try{return JSON.parse(localStorage.getItem(citiesKey()))||defaultCities}catch{return defaultCities}}function saveCities(){try{localStorage.setItem(citiesKey(),JSON.stringify(presetCities))}catch(e){showInAppToast("⚠️","الصورة كبيرة جداً","تم تجاوز مساحة التخزين. جرّب صورة أصغر أو احذف بعض المدن/الصور.");throw e}}function loadQuran(){try{return JSON.parse(localStorage.getItem(quranKey()))||{}}catch{return{}}}function saveQuran(d){localStorage.setItem(quranKey(),JSON.stringify(d))}function cleanTime(t){return String(t||"").split(" ")[0]}function toDateToday(time){const[h,m]=String(time).split(":").map(Number);const d=new Date();d.setHours(h||0,m||0,0,0);return d}function format12h(time){if(!time)return"--:--";const[h,m]=String(time).split(":").map(Number),suffix=h>=12?"PM":"AM",hour=h%12||12;return`${hour}:${String(m).padStart(2,"0")} ${suffix}`}function formatDate(d){return`${String(d.getDate()).padStart(2,"0")}/${String(d.getMonth()+1).padStart(2,"0")}/${d.getFullYear()}`}
 function startClock(){if(clockTimer)clearInterval(clockTimer);const tick=()=>{const now=new Date();document.getElementById("liveTime").textContent=now.toLocaleTimeString("en-US",{hour:"2-digit",minute:"2-digit",second:"2-digit"});document.getElementById("liveDate").textContent=formatDate(now)};tick();clockTimer=setInterval(tick,1000)}
@@ -199,7 +228,76 @@ function addCity(){
 }
 function openTrackingPopup(){renderTrackingPopup();openModal("trackingModal")}function renderTrackingPopup(){const tr=document.getElementById("trackerGrid");tr.innerHTML="";Object.entries(prayerConfig).forEach(([key,cfg])=>{const btn=document.createElement("button");btn.className="tracker-btn"+(isPrayerDone(todayKey(),key)?" done":"");btn.textContent=`${cfg.emoji} ${cfg.ar} ${isPrayerDone(todayKey(),key)?"✅":""}`;btn.onclick=()=>togglePrayerDone(key);tr.appendChild(btn)});renderReport()}function resetToday(){if(!confirm("هل تريد مسح تتبع اليوم فقط؟"))return;const data=loadTracker();delete data[todayKey()];saveTracker(data);renderPrayerCards();renderMonthlyDashboard();renderTrackingPopup()}function renderReport(){const grid=document.getElementById("reportGrid"),data=loadTracker(),cm=monthKey(),days=new Date(new Date().getFullYear(),new Date().getMonth()+1,0).getDate();grid.innerHTML="";Object.entries(prayerConfig).forEach(([key,cfg])=>{let count=0;Object.entries(data).forEach(([date,p])=>{if(date.startsWith(cm)&&p[key])count++});const percent=Math.round(count/days*100),card=document.createElement("div");card.className="report-card";card.innerHTML=`<div class="big">${percent}%</div><div class="label">${cfg.emoji} ${cfg.ar}</div><div class="label">${count} / ${days} يوم</div><div class="progress-bar"><div class="progress-fill" style="width:${percent}%"></div></div>`;grid.appendChild(card)})}
 function openMonthlyPopup(){ensureMonthPicker();renderMonthlyDashboard();openModal("monthlyModal")}function ensureMonthPicker(){if(document.getElementById("monthPicker"))return;const header=document.querySelector("#monthlyModal .modal-header");const picker=document.createElement("input");picker.type="month";picker.id="monthPicker";picker.style.maxWidth="180px";picker.value=monthKey();picker.onchange=renderMonthlyDashboard;header.insertBefore(picker,header.querySelector("button"))}function renderMonthlyDashboard(){const grid=document.getElementById("monthGrid");if(!grid)return;grid.innerHTML="";const data=loadTracker(),now=new Date(),picker=document.getElementById("monthPicker"),selectedMonth=picker?.value||monthKey(),parts=selectedMonth.split("-"),year=Number(parts[0]),month=Number(parts[1])-1,days=new Date(year,month+1,0).getDate(),today=now.getDate(),isCurrentMonth=year===now.getFullYear()&&month===now.getMonth();for(let day=1;day<=days;day++){const date=`${year}-${String(month+1).padStart(2,"0")}-${String(day).padStart(2,"0")}`,dn=new Date(year,month,day).toLocaleDateString("ar-KW",{weekday:"short"});let done=0;const card=document.createElement("div");card.className="month-day"+(isCurrentMonth&&day===today?" today":"");let html=`<div class="month-day-head"><span>${dn}</span><span>${String(day).padStart(2,"0")}/${String(month+1).padStart(2,"0")}</span></div><div class="mini-prayers">`;Object.entries(prayerConfig).forEach(([key,cfg])=>{const dateObj=new Date(year,month,day,23,59,59),futureDay=dateObj>new Date()&&date!==todayKey(),ok=!!data[date]?.[key];if(ok)done++;const disabled=futureDay?"disabled":"";html+=`<button class="mini-prayer ${ok?"done":futureDay?"":"missed"}" ${disabled} title="${cfg.ar}" onclick="togglePrayerDoneByDate('${date}','${key}',false)">${cfg.emoji}</button>`});html+=`</div><div class="month-total">${done} / 5</div>`;card.innerHTML=html;grid.appendChild(card)}}
-function openQuranPopup(){renderQuranList();openModal("quranModal")}function renderQuranList(){const list=document.getElementById("quranList"),done=loadQuran();list.innerHTML="";[...juzAmma].sort((a,b)=>(done[b.n]?1:0)-(done[a.n]?1:0)||a.v-b.v).forEach(s=>{const item=document.createElement("div");item.className="quran-item"+(done[s.n]?" done":"");item.innerHTML=`<div class="quran-number">${s.n}</div><div><div class="quran-title">سورة ${s.name}</div><div class="quran-meta">${s.v} آيات</div></div><button class="${done[s.n]?"btn-red":"btn-green"}" onclick="toggleSurah(${s.n})">${done[s.n]?"إلغاء":"تمت القراءة"}</button>`;list.appendChild(item)})}function toggleSurah(n){const d=loadQuran();const willBeDone=!d[n];d[n]=willBeDone;saveQuran(d);renderQuranList();if(willBeDone){const s=juzAmma.find(x=>x.n===n);showCelebration("📖","أحسنت القراءة","تم إكمال سورة "+(s?s.name:"")+" بنجاح")}}
+function openQuranPopup(){renderQuranList();openModal("quranModal")}function renderQuranList(){
+  const list=document.getElementById("quranList");
+  const done=loadQuran();
+  const surahs=getAllSurahs();
+  const total=surahs.length;
+  const completed=surahs.filter(s=>!!done[String(s.n)]).length;
+  const percent=total?Math.round((completed/total)*100):0;
+
+  const progressText=document.getElementById("quranProgressText");
+  const progressFill=document.getElementById("quranProgressFill");
+  if(progressText) progressText.textContent=`${completed} / ${total} - ${percent}%`;
+  if(progressFill) progressFill.style.width=percent+"%";
+
+  list.innerHTML="";
+
+  surahs
+    .sort((a,b)=>(done[String(b.n)]?1:0)-(done[String(a.n)]?1:0)||a.v-b.v)
+    .forEach(s=>{
+      const key=String(s.n);
+      const item=document.createElement("div");
+      item.className="quran-item"+(done[key]?" done":"");
+      item.innerHTML=`
+        <div>
+          <div class="quran-title">سورة ${s.name}</div>
+          <div class="quran-meta">${s.v} آيات</div>
+        </div>
+        <button class="${done[key]?"btn-red":"btn-green"}" onclick="toggleSurah('${key}')">${done[key]?"إلغاء":"تمت القراءة"}</button>
+      `;
+      list.appendChild(item);
+    });
+}
+
+function addSurah(){
+  const name=document.getElementById("surahName").value.trim();
+  const ayat=parseInt(document.getElementById("surahAyat").value.trim());
+
+  if(!name||!ayat){
+    showInAppToast("⚠️","بيانات ناقصة","أدخل اسم السورة وعدد الآيات.");
+    return;
+  }
+
+  const custom=loadCustomSurahs();
+  const newSurah={
+    n:"custom_"+Date.now(),
+    name:name,
+    v:ayat
+  };
+
+  custom.push(newSurah);
+  saveCustomSurahs(custom);
+
+  document.getElementById("surahName").value="";
+  document.getElementById("surahAyat").value="";
+
+  renderQuranList();
+  showInAppToast("✅","تمت الإضافة","تمت إضافة السورة بنجاح.");
+}
+function toggleSurah(n){
+  const d=loadQuran();
+  const key=String(n);
+  const willBeDone=!d[key];
+  d[key]=willBeDone;
+  saveQuran(d);
+  renderQuranList();
+  if(willBeDone){
+    const s=getAllSurahs().find(x=>String(x.n)===key);
+    showCelebration("📖","أحسنت القراءة","تم إكمال سورة "+(s?s.name:"")+" بنجاح");
+  }
+}
+
 function openWhatsapp(message){const selected=recipients.filter(r=>r.selected);if(!selected.length){showInAppToast("⚠️","اختر مستلم","اختر مستلم واحد على الأقل.");return}selected.forEach((r,i)=>setTimeout(()=>{const text=encodeURIComponent(message),desktop=`whatsapp://send?phone=${r.phone}&text=${text}`,web=`https://wa.me/${r.phone}?text=${text}`;window.location.href=desktop;setTimeout(()=>window.open(web,"_blank"),900)},i*1400))}function openModal(id){document.getElementById(id).classList.add("show")}function closeModal(id){document.getElementById(id).classList.remove("show")}function showInAppToast(icon,title,body){const toast=document.createElement("div");toast.className="toast-card";toast.innerHTML=`<div class="toast-icon">${icon}</div><div><div class="toast-title">${title}</div><div class="toast-body">${body}</div></div><button class="toast-close" type="button">×</button>`;const close=()=>{toast.style.animation="toastOut .22s ease forwards";setTimeout(()=>toast.remove(),230)};toast.querySelector(".toast-close").onclick=close;document.getElementById("toastWrap").appendChild(toast);setTimeout(close,5200)}
 function playBeep(soft=false){try{const C=window.AudioContext||window.webkitAudioContext,ctx=new C(),osc=ctx.createOscillator(),gain=ctx.createGain();osc.type="sine";osc.frequency.value=soft?520:740;gain.gain.value=soft?.025:.09;osc.connect(gain);gain.connect(ctx.destination);osc.start();setTimeout(()=>osc.frequency.value=soft?650:880,180);setTimeout(()=>{osc.stop();ctx.close()},soft?250:950)}catch{}}
 function showCelebration(icon,title,text){const overlay=document.getElementById("celebrationOverlay"),card=document.getElementById("celebrationCard");document.getElementById("celebrationIcon").textContent=icon;document.getElementById("celebrationTitle").textContent=title;document.getElementById("celebrationText").textContent=text;overlay.classList.add("show");[...overlay.querySelectorAll(".confetti,.sparkle")].forEach(x=>x.remove());const colors=["#f7c873","#25d366","#ff6b6b","#ffffff","#7ef0a6"];for(let i=0;i<85;i++){const c=document.createElement("div");c.className="confetti";c.style.left=Math.random()*100+"vw";c.style.background=colors[i%colors.length];c.style.animationDelay=Math.random()*0.45+"s";overlay.appendChild(c)}for(let i=0;i<18;i++){const s=document.createElement("div");s.className="sparkle";s.textContent=["✨","⭐","💫","🌟"][i%4];s.style.left=15+Math.random()*70+"%";s.style.top=15+Math.random()*70+"%";s.style.animationDelay=Math.random()*0.35+"s";overlay.appendChild(s)}if(celebrationTimer)clearTimeout(celebrationTimer);celebrationTimer=setTimeout(()=>overlay.classList.remove("show"),5000)}
